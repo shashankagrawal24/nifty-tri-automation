@@ -1,0 +1,2038 @@
+{
+  "fetched_at_utc": "2026-11-29T22:11:54Z",
+  "window": {
+    "start": "2026-10-28",
+    "end": "2026-11-29"
+  },
+  "tri": {
+    "NIFTY AUTO": [
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "37755.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "38322.89",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "38588.09",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "38145.18",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "38542.75",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "38284.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "36670.03",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "37170.92",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "36904.66",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "37386.00",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "37789.11",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "38180.41",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "37380.71",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "37269.18",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "37227.98",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "36946.83",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "35478.52",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "35073.09",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "34482.84",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "34030.06",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "34328.37",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115225123800",
+        "Index Name": "Nifty Auto",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "34411.03",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY BANK": [
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "88491.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "89185.24",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "89421.01",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "87851.81",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "90729.21",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "88522.27",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "87084.40",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "87413.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "86434.85",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "85674.32",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "86354.28",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "85335.01",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "83859.54",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "82609.36",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "82939.75",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "81097.57",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "78486.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "77962.21",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "77207.27",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "76764.73",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "77077.34",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587115928254400",
+        "Index Name": "Nifty Bank",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "76175.81",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY CHEMICALS": [
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "41684.13",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "41121.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "40773.04",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "41044.30",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "41389.54",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "41448.60",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "40909.34",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "40977.17",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "41033.22",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "41085.87",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "41424.55",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "41258.91",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "40400.59",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "40147.32",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "40049.75",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "39944.38",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "40193.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "39573.30",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "39098.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "38443.02",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "38846.56",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587116647007200",
+        "Index Name": "Nifty Chemicals",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "38659.51",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY CONSUMER DURABLES": [
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "44722.54",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "44607.56",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "45208.33",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "45268.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "45002.83",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "45185.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "43600.70",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "45009.81",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "45117.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "44945.02",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "45215.78",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "45059.48",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "44731.30",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "44325.43",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "44436.52",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "43695.14",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "42703.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "41851.69",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "41459.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "40369.26",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "41099.60",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587117334147300",
+        "Index Name": "Nifty Consumer Durables",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "40606.43",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY FINANCIAL SERVICES": [
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "36284.59",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "36773.38",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "36832.39",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "36049.45",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "36968.45",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "36236.58",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "35842.98",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "36102.55",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "35866.46",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "35661.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "35919.87",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "35415.80",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "35059.28",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "34797.76",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "34930.04",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "34054.96",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "32749.33",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "32464.22",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "31876.78",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "31637.56",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "31623.25",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118037285600",
+        "Index Name": "Nifty Financial Services",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "31247.42",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY FMCG": [
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "81875.03",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "82642.23",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "83424.02",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "80377.93",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "80749.18",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "80796.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "79141.01",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "79211.75",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "79372.28",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "77917.31",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "77925.51",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "78367.57",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "77490.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "77589.22",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "77681.62",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "77161.22",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "76810.21",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "75658.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "72993.76",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "72361.90",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "72816.14",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587118756049300",
+        "Index Name": "Nifty FMCG",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "71149.15",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY HEALTHCARE": [
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "21207.11",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "21298.25",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "21254.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "20811.46",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "20862.10",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "20700.13",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "20587.98",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "20573.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "20495.71",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "20573.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "20653.14",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "20719.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "20782.87",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "20509.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "20210.10",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "20074.64",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "19935.32",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "19790.76",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "19669.90",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "19634.53",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "19329.42",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587119454017700",
+        "Index Name": "Nifty Healthcare",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "19217.46",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY IT": [
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "47457.47",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "48368.52",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "46659.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "46143.03",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "45377.89",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "44793.78",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "45290.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "45858.07",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "46273.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "46259.48",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "46596.16",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "46787.47",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "47038.55",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "47619.12",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "47775.89",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "47572.98",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "46448.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "47158.30",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "47000.26",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "47238.41",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "46165.66",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587120162306000",
+        "Index Name": "Nifty IT",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "45712.20",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY MEDIA": [
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "2058.52",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "2047.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "2054.73",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "2150.25",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "2158.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "2195.23",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "2191.58",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "2181.53",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "2167.60",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "2160.70",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "2165.07",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "2113.11",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "2098.62",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "2088.64",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "2053.49",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "2085.13",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "2101.22",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "1998.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "1988.54",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "2003.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "2033.32",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121242010400",
+        "Index Name": "Nifty Media",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "2011.22",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY METAL": [
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "18167.84",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "17916.25",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "17709.72",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "18077.95",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "18769.11",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "18812.96",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "18694.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "19165.59",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "19055.51",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "19345.45",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "19536.17",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "19556.86",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "19371.09",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "19460.27",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "19391.67",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "19255.80",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "19088.88",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "18569.49",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "18594.73",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "18017.20",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "18114.31",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587121929523400",
+        "Index Name": "Nifty Metal",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "17993.41",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY OIL & GAS": [
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "17619.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "17655.04",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "17595.21",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "17423.15",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "17781.35",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "17696.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "17545.16",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "17572.36",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "17494.60",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "17421.23",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "17539.63",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "17634.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "17455.35",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "17412.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "17383.70",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "17273.70",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "17214.44",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "16953.24",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "16811.12",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "15867.06",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "15939.34",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587122610280700",
+        "Index Name": "Nifty Oil & Gas",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "15853.46",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY PHARMA": [
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "36317.81",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "36464.79",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "36303.18",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "35459.55",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "35582.44",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "35563.47",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "35348.76",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "35294.39",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "35220.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "35769.02",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "35944.48",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "36070.69",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "36214.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "35627.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "35016.42",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "34598.04",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "34254.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "34110.42",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "33968.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "33993.05",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "33474.16",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123288923900",
+        "Index Name": "Nifty Pharma",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "33261.81",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY REALTY": [
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "1068.99",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "1084.48",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "25 Nov 2026",
+        "TotalReturnsIndex": "1050.11",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "23 Nov 2026",
+        "TotalReturnsIndex": "1049.91",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "20 Nov 2026",
+        "TotalReturnsIndex": "1046.64",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "19 Nov 2026",
+        "TotalReturnsIndex": "1029.01",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "18 Nov 2026",
+        "TotalReturnsIndex": "1024.07",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "17 Nov 2026",
+        "TotalReturnsIndex": "1032.81",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "16 Nov 2026",
+        "TotalReturnsIndex": "1013.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "13 Nov 2026",
+        "TotalReturnsIndex": "1026.97",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "12 Nov 2026",
+        "TotalReturnsIndex": "1041.45",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "11 Nov 2026",
+        "TotalReturnsIndex": "996.50",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "09 Nov 2026",
+        "TotalReturnsIndex": "1000.69",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "08 Nov 2026",
+        "TotalReturnsIndex": "993.08",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "06 Nov 2026",
+        "TotalReturnsIndex": "999.57",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "05 Nov 2026",
+        "TotalReturnsIndex": "998.68",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "04 Nov 2026",
+        "TotalReturnsIndex": "964.67",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "03 Nov 2026",
+        "TotalReturnsIndex": "937.97",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "02 Nov 2026",
+        "TotalReturnsIndex": "916.61",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "30 Oct 2026",
+        "TotalReturnsIndex": "907.29",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "29 Oct 2026",
+        "TotalReturnsIndex": "913.88",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931587123960811800",
+        "Index Name": "Nifty Realty",
+        "Date": "28 Oct 2026",
+        "TotalReturnsIndex": "889.38",
+        "NTR_Value": "-"
+      }
+    ]
+  },
+  "errors": []
+}
