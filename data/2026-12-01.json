@@ -1,0 +1,356 @@
+{
+  "fetched_at_utc": "2026-12-01T05:58:24Z",
+  "window": {
+    "start": "2026-11-26",
+    "end": "2026-12-01"
+  },
+  "tri": {
+    "NIFTY 50": [
+      {
+        "RequestNumber": "TRI63931701504613395400",
+        "Index Name": "Nifty 50",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "39768.17",
+        "NTR_Value": "34473.55"
+      },
+      {
+        "RequestNumber": "TRI63931701504613395400",
+        "Index Name": "Nifty 50",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "38941.91",
+        "NTR_Value": "33797.68"
+      },
+      {
+        "RequestNumber": "TRI63931701504613395400",
+        "Index Name": "Nifty 50",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "39363.60",
+        "NTR_Value": "34163.66"
+      }
+    ],
+    "NIFTY 100": [
+      {
+        "RequestNumber": "TRI63931701505425848700",
+        "Index Name": "Nifty 100",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "37509.90",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701505425848700",
+        "Index Name": "Nifty 100",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "36749.82",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701505425848700",
+        "Index Name": "Nifty 100",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "37086.31",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY 500": [
+      {
+        "RequestNumber": "TRI63931701506277107100",
+        "Index Name": "Nifty 500",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "39271.23",
+        "NTR_Value": "36062.38"
+      },
+      {
+        "RequestNumber": "TRI63931701506277107100",
+        "Index Name": "Nifty 500",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "38562.04",
+        "NTR_Value": "35435.25"
+      },
+      {
+        "RequestNumber": "TRI63931701506277107100",
+        "Index Name": "Nifty 500",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "38782.85",
+        "NTR_Value": "35638.16"
+      }
+    ],
+    "NIFTY MIDCAP 150": [
+      {
+        "RequestNumber": "TRI63931701507027121900",
+        "Index Name": "Nifty Midcap 150",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "29486.42",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701507027121900",
+        "Index Name": "Nifty Midcap 150",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "28993.67",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701507027121900",
+        "Index Name": "Nifty Midcap 150",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "28990.24",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY SMALLCAP 250": [
+      {
+        "RequestNumber": "TRI63931701507761726400",
+        "Index Name": "Nifty Smallcap 250",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "22948.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701507761726400",
+        "Index Name": "Nifty Smallcap 250",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "22802.94",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701507761726400",
+        "Index Name": "Nifty Smallcap 250",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "22681.98",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY LARGEMIDCAP 250": [
+      {
+        "RequestNumber": "TRI63931701508668212300",
+        "Index Name": "NIFTY LargeMidcap 250",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "22586.39",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701508668212300",
+        "Index Name": "NIFTY LargeMidcap 250",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "22167.25",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701508668212300",
+        "Index Name": "NIFTY LargeMidcap 250",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "22271.34",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY500 MULTICAP 50:25:25": [
+      {
+        "RequestNumber": "TRI63931701509402651200",
+        "Index Name": "Nifty500 Multicap 50:25:25",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "22476.89",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701509402651200",
+        "Index Name": "Nifty500 Multicap 50:25:25",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "22114.40",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701509402651200",
+        "Index Name": "Nifty500 Multicap 50:25:25",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "22191.56",
+        "NTR_Value": "-"
+      }
+    ],
+    "NIFTY REITS & INVITS": [
+      {
+        "RequestNumber": "TRI63931701510167801500",
+        "Index Name": "Nifty REITs & InvITs",
+        "Date": "30 Nov 2026",
+        "TotalReturnsIndex": "2330.37",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701510167801500",
+        "Index Name": "Nifty REITs & InvITs",
+        "Date": "27 Nov 2026",
+        "TotalReturnsIndex": "2342.19",
+        "NTR_Value": "-"
+      },
+      {
+        "RequestNumber": "TRI63931701510167801500",
+        "Index Name": "Nifty REITs & InvITs",
+        "Date": "26 Nov 2026",
+        "TotalReturnsIndex": "2339.45",
+        "NTR_Value": "-"
+      }
+    ]
+  },
+  "price": {
+    "NIFTY 1D RATE INDEX": [
+      {
+        "RequestNumber": "His63931701510965110600",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 1D Rate Index",
+        "HistoricalDate": "30 Nov 2026",
+        "OPEN": "-",
+        "HIGH": "-",
+        "LOW": "-",
+        "CLOSE": "2631.90"
+      },
+      {
+        "RequestNumber": "His63931701510965110600",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 1D Rate Index",
+        "HistoricalDate": "27 Nov 2026",
+        "OPEN": "-",
+        "HIGH": "-",
+        "LOW": "-",
+        "CLOSE": "2630.67"
+      },
+      {
+        "RequestNumber": "His63931701510965110600",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 1D Rate Index",
+        "HistoricalDate": "26 Nov 2026",
+        "OPEN": "-",
+        "HIGH": "-",
+        "LOW": "-",
+        "CLOSE": "2630.26"
+      }
+    ],
+    "NIFTY COMPOSITE G-SEC INDEX": [
+      {
+        "RequestNumber": "His63931701511746005200",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty Composite G-sec Index",
+        "HistoricalDate": "30 Nov 2026",
+        "OPEN": "3118.65",
+        "HIGH": "3118.66",
+        "LOW": "3111.07",
+        "CLOSE": "3113.22"
+      },
+      {
+        "RequestNumber": "His63931701511746005200",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty Composite G-sec Index",
+        "HistoricalDate": "27 Nov 2026",
+        "OPEN": "3127.7",
+        "HIGH": "3127.71",
+        "LOW": "3115.36",
+        "CLOSE": "3116.79"
+      },
+      {
+        "RequestNumber": "His63931701511746005200",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty Composite G-sec Index",
+        "HistoricalDate": "26 Nov 2026",
+        "OPEN": "3140.58",
+        "HIGH": "3140.59",
+        "LOW": "3127.09",
+        "CLOSE": "3127.09"
+      }
+    ],
+    "NIFTY 500": [
+      {
+        "RequestNumber": "His63931701512512056400",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 500",
+        "HistoricalDate": "30 Nov 2026",
+        "OPEN": "24104.3",
+        "HIGH": "24390.2",
+        "LOW": "24074.6",
+        "CLOSE": "24389.80"
+      },
+      {
+        "RequestNumber": "His63931701512512056400",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 500",
+        "HistoricalDate": "27 Nov 2026",
+        "OPEN": "24077.8",
+        "HIGH": "24166.45",
+        "LOW": "23915.45",
+        "CLOSE": "23949.35"
+      },
+      {
+        "RequestNumber": "His63931701512512056400",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 500",
+        "HistoricalDate": "26 Nov 2026",
+        "OPEN": "24075",
+        "HIGH": "24180.8",
+        "LOW": "24005.8",
+        "CLOSE": "24086.50"
+      }
+    ],
+    "NIFTY 50": [
+      {
+        "RequestNumber": "His63931701513261610500",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 50",
+        "HistoricalDate": "30 Nov 2026",
+        "OPEN": "25785.7",
+        "HIGH": "26150.55",
+        "LOW": "25729.65",
+        "CLOSE": "26150.55"
+      },
+      {
+        "RequestNumber": "His63931701513261610500",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 50",
+        "HistoricalDate": "27 Nov 2026",
+        "OPEN": "25839.25",
+        "HIGH": "25909.15",
+        "LOW": "25565.9",
+        "CLOSE": "25607.20"
+      },
+      {
+        "RequestNumber": "His63931701513261610500",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty 50",
+        "HistoricalDate": "26 Nov 2026",
+        "OPEN": "25873.2",
+        "HIGH": "25974.95",
+        "LOW": "25733.5",
+        "CLOSE": "25884.50"
+      }
+    ],
+    "NIFTY MIDSMALLCAP 400": [
+      {
+        "RequestNumber": "His63931701514027312100",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty MidSmallcap 400",
+        "HistoricalDate": "30 Nov 2026",
+        "OPEN": "21023.8",
+        "HIGH": "21178.05",
+        "LOW": "21016.1",
+        "CLOSE": "21178.05"
+      },
+      {
+        "RequestNumber": "His63931701514027312100",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty MidSmallcap 400",
+        "HistoricalDate": "27 Nov 2026",
+        "OPEN": "20887.9",
+        "HIGH": "21032.6",
+        "LOW": "20876.9",
+        "CLOSE": "20900.25"
+      },
+      {
+        "RequestNumber": "His63931701514027312100",
+        "Index Name": "",
+        "INDEX_NAME": "Nifty MidSmallcap 400",
+        "HistoricalDate": "26 Nov 2026",
+        "OPEN": "20818.6",
+        "HIGH": "20942.75",
+        "LOW": "20793.5",
+        "CLOSE": "20860.05"
+      }
+    ]
+  },
+  "errors": []
+}
